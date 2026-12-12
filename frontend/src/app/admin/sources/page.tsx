@@ -14,6 +14,7 @@ type Source = {
   source_type: string;
   url?: string | null;
   connector_key?: string | null;
+  config?: string | null;
   is_active: boolean;
   interval_minutes: number;
   last_checked_at?: string | null;
@@ -45,6 +46,7 @@ const emptySource = {
   source_type: "website",
   url: "",
   connector_key: "",
+  config: "",
   interval_minutes: "360",
   is_active: true,
 };
@@ -103,6 +105,7 @@ export default function AdminSourcesPage() {
         source_type: form.source_type,
         url: form.url || null,
         connector_key: form.connector_key || null,
+        config: form.config || null,
         interval_minutes: Number(form.interval_minutes),
         is_active: form.is_active,
       };
@@ -149,6 +152,7 @@ export default function AdminSourcesPage() {
         source_type: source.source_type,
         url: source.url,
         connector_key: source.connector_key,
+        config: source.config,
         interval_minutes: source.interval_minutes,
         is_active: !source.is_active,
       });
@@ -243,13 +247,16 @@ export default function AdminSourcesPage() {
           </label>
           <label className="text-xs font-bold text-slate-500">
             کلید Connector
-            <input
+            <select
               className="input mt-1"
-              dir="ltr"
-              placeholder="demo"
               value={form.connector_key || ""}
               onChange={(e) => setForm({ ...form, connector_key: e.target.value })}
-            />
+            >
+              <option value="">— انتخاب کنید —</option>
+              <option value="demo">demo — داده آزمایشی</option>
+              <option value="json">json — پاسخ JSON با نگاشت فیلدها</option>
+              <option value="html_list">html_list — لیست HTML با selector</option>
+            </select>
           </label>
           <label className="text-xs font-bold text-slate-500">
             بازه بررسی
@@ -264,6 +271,21 @@ export default function AdminSourcesPage() {
                 </option>
               ))}
             </select>
+          </label>
+          <label className="text-xs font-bold text-slate-500 sm:col-span-3">
+            پیکربندی Connector (JSON — برای json و html_list)
+            <textarea
+              className="input mt-1 font-mono text-[11px]"
+              dir="ltr"
+              rows={4}
+              placeholder='{"items_path":"data.items","fields":{"name":"title","old_price":"oldPrice","new_price":"price"}}'
+              value={form.config || ""}
+              onChange={(e) => setForm({ ...form, config: e.target.value })}
+            />
+            <span className="mt-1 block text-[10px] font-normal text-slate-400" dir="rtl">
+              json: items_path + fields (name، old_price، new_price، discount_percent، product_name، brand،
+              barcode، end_date) · html_list: item_selector + fields با selector CSS
+            </span>
           </label>
           <label className="flex items-center gap-2 text-xs font-bold text-slate-600">
             <input
@@ -337,6 +359,7 @@ export default function AdminSourcesPage() {
                         source_type: src.source_type,
                         url: src.url || "",
                         connector_key: src.connector_key || "",
+                        config: src.config || "",
                         interval_minutes: String(src.interval_minutes),
                         is_active: src.is_active,
                       });

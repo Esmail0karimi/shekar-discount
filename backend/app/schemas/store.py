@@ -55,6 +55,8 @@ class SourceIn(BaseModel):
     source_type: str
     url: str | None = None
     connector_key: str | None = None
+    # پیکربندی JSON Connector (رشته) — مثل نگاشت فیلدها یا selectorهای CSS
+    config: str | None = None
     is_active: bool = True
     interval_minutes: int = Field(default=360, ge=5, le=10080)
 

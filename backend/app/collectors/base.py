@@ -35,6 +35,9 @@ class BaseConnector(ABC):
     display_name: str = ""
 
     @abstractmethod
-    def fetch(self, source_url: str | None) -> list[CollectedDiscount]:
-        """منبع را بررسی و لیست تخفیف‌های جدید را برگرداند."""
+    def fetch(self, source_url: str | None, config: dict | None = None) -> list[CollectedDiscount]:
+        """منبع را بررسی و لیست تخفیف‌های جدید را برگرداند.
+
+        `config` پیکربندی JSON ثبت‌شده روی منبع است (اختیاری).
+        """
         raise NotImplementedError

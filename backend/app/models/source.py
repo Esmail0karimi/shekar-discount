@@ -35,6 +35,8 @@ class DiscountSource(Base, TimestampMixin):
     source_type: Mapped[SourceType] = mapped_column(Enum(SourceType), nullable=False)
     url: Mapped[str | None] = mapped_column(String(1024))
     connector_key: Mapped[str | None] = mapped_column(String(64))  # کلید ماژول Connector
+    # پیکربندی JSON اختصاصی Connector (نگاشت فیلدها، selectorها و...) — رشته JSON
+    config: Mapped[str | None] = mapped_column(Text)
     is_active: Mapped[bool] = mapped_column(Boolean, default=True, nullable=False)
     interval_minutes: Mapped[int] = mapped_column(Integer, default=360, nullable=False)
     last_checked_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))

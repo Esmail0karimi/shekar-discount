@@ -12,7 +12,7 @@ class DemoConnector(BaseConnector):
     key = "demo"
     display_name = "داده آزمایشی (Demo)"
 
-    def fetch(self, source_url: str | None) -> list[CollectedDiscount]:
+    def fetch(self, source_url: str | None, config: dict | None = None) -> list[CollectedDiscount]:
         return [
             CollectedDiscount(
                 name="[آزمایشی] برنج طارم — تخفیف نمونه",

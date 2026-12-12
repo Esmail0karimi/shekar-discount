@@ -6,6 +6,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.collectors.base import BaseConnector, CollectedDiscount
+from app.collectors.configurable import GenericJsonConnector, HtmlListConnector
 from app.collectors.demo import DemoConnector
 from app.models.discount import Discount, DiscountStatus, VerificationStatus
 from app.models.product import Product
@@ -15,6 +16,8 @@ from app.services.pricing import validate_price_pair
 
 CONNECTORS: dict[str, type[BaseConnector]] = {
     DemoConnector.key: DemoConnector,
+    GenericJsonConnector.key: GenericJsonConnector,
+    HtmlListConnector.key: HtmlListConnector,
 }
 
 
@@ -57,6 +60,18 @@ def _is_duplicate(db: Session, source_id: int, item: CollectedDiscount, store_id
     return db.execute(stmt).first() is not None
 
 
+def _parse_config(raw: str | None) -> dict:
+    if not raw:
+        return {}
+    import json
+
+    try:
+        data = json.loads(raw)
+        return data if isinstance(data, dict) else {}
+    except json.JSONDecodeError:
+        return {}
+
+
 def run_source(db: Session, source: DiscountSource) -> CollectorRun:
     """یک بار بررسی منبع را اجرا کرده و نتایج جدید را ذخیره می‌کند."""
     started = datetime.now(timezone.utc)
@@ -67,7 +82,8 @@ def run_source(db: Session, source: DiscountSource) -> CollectorRun:
         connector = get_connector(source.connector_key or "")
         if connector is None:
             raise RuntimeError(f"Connector '{source.connector_key}' ثبت نشده است")
-        items = connector.fetch(source.url)
+        config = _parse_config(source.config)
+        items = connector.fetch(source.url, config)
         found = len(items)
         store = db.get(Store, source.store_id)
         for item in items:

@@ -1,0 +1,24 @@
+{
+  "_note": "فهرست اولیه از سفارش کارفرما. وجود، نام دقیق، آدرس و شعبه‌های هر فروشگاه باید به‌صورت میدانی/رسمی راستی‌آزمایی شود. فیلد website فقط «کاندید دامنه رسمی» است و تا تأیید اسکریپت verify_stores.py قابل استناد نیست.",
+  "target_city": "ساری",
+  "stores": [
+    { "name": "رفاه", "slug": "refah", "website": "https://www.refah-chain.ir/", "telegram_channel": null, "notes": "زنجیره فروشگاه رفاه" },
+    { "name": "افق کوروش", "slug": "okala", "website": "https://okala.ir/", "telegram_channel": null, "notes": "وب‌سایت رسمی okala.ir" },
+    { "name": "جانبو", "slug": "canbo", "website": "https://canbo.ir/", "telegram_channel": null, "notes": "" },
+    { "name": "هایپراستار", "slug": "hyperstar", "website": "https://hyperstar.ir/", "telegram_channel": null, "notes": "" },
+    { "name": "هایپر قدمت", "slug": "ghadamat", "website": null, "telegram_channel": null, "notes": "دامنه رسمی نامشخص — نیازمند بررسی میدانی" },
+    { "name": "هایپر اکسیژن پلاس", "slug": "oxygen-plus", "website": "https://oxygenpl.com/", "telegram_channel": null, "notes": "کاندید دامنه oxygenpl.com — تأیید نشده" },
+    { "name": "لارما", "slug": "larma", "website": null, "telegram_channel": null, "notes": "دامنه رسمی نامشخص" },
+    { "name": "فروشگاه هفت", "slug": "haft", "website": null, "telegram_channel": null, "notes": "نام تجاری «سون/هفت» — دامنه نامشخص" },
+    { "name": "دیلی مارکت", "slug": "daily-market", "website": null, "telegram_channel": null, "notes": "دامنه رسمی نامشخص" },
+    { "name": "فامیلی مارکت", "slug": "family-market", "website": null, "telegram_channel": null, "notes": "دامنه رسمی نامشخص" },
+    { "name": "اتکا", "slug": "atka", "website": "https://atka-market.ir/", "telegram_channel": null, "notes": "کاندید دامنه — تأیید نشده" },
+    { "name": "شیرین عسل", "slug": "shirin-asal", "website": null, "telegram_channel": null, "notes": "دامنه رسمی نامشخص" },
+    { "name": "بینجلو", "slug": "binjalo", "website": null, "telegram_channel": null, "notes": "دامنه رسمی نامشخص" },
+    { "name": "فروشگاه بزرگ میرشجاعی", "slug": "mirshojai", "website": null, "telegram_channel": null, "notes": "فروشگاه محلی ساری — اطلاعات رسمی موجود نیست" },
+    { "name": "هایپرمارکت باقری", "slug": "bagheri", "website": null, "telegram_channel": null, "notes": "فروشگاه محلی ساری — اطلاعات رسمی موجود نیست" },
+    { "name": "شهروند مارکت", "slug": "shahrivand", "website": "https://shahrivand.com/", "telegram_channel": null, "notes": "کاندید دامنه — تأیید نشده" },
+    { "name": "هایپرمارکت میلاد", "slug": "milad", "website": null, "telegram_channel": null, "notes": "فروشگاه محلی ساری — اطلاعات رسمی موجود نیست" },
+    { "name": "هایپر بهشاپ", "slug": "behshop", "website": null, "telegram_channel": null, "notes": "دامنه رسمی نامشخص" }
+  ]
+}
