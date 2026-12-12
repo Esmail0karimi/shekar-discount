@@ -41,6 +41,10 @@ def setup_db():
 
 @pytest.fixture()
 def client():
+    # پاک‌سازی شمارنده محدودیت نرخ ورود بین تست‌ها (ایزوله‌سازی)
+    from app import main as app_main
+
+    app_main._login_failures.clear()
     with TestClient(app) as c:
         yield c
 

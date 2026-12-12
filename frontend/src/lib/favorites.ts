@@ -1,8 +1,8 @@
 "use client";
 
 export type FavoriteEntry = {
-  key: string; // "p:<id>" برای محصول، "d:<id>" برای تخفیف
-  kind: "product" | "discount";
+  key: string; // "p:<id>" برای محصول، "d:<id>" برای تخفیف، "s:<id>" برای فروشگاه
+  kind: "product" | "discount" | "store";
   id: number;
   label: string;
   addedAt: number;
@@ -52,4 +52,53 @@ export function toggleFavorite(
 export function subscribeFavorites(cb: (items: FavoriteEntry[]) => void): () => void {
   listeners.add(cb);
   return () => listeners.delete(cb);
+}
+
+/** همگام‌سازی علاقه‌مندی‌های محلی با حساب کاربری (فقط هنگام ورود). */
+export async function syncLocalFavorites(): Promise<void> {
+  const { API_URL } = await import("@/lib/api");
+  const { getUserToken } = await import("@/lib/auth");
+  const token = getUserToken();
+  if (!token) return;
+  const items = getFavorites();
+  if (!items.length) return;
+  try {
+    await fetch(`${API_URL}/api/v1/favorites/sync`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
+      body: JSON.stringify({
+        items: items.map((i) => ({ kind: i.kind, target_id: i.id, label: i.label })),
+      }),
+    });
+  } catch {
+    /* همگام‌سازی در صورت خطا بعداً دوباره تلاش می‌شود */
+  }
+}
+
+/** دریافت علاقه‌مندی‌های سرور (در صورت ورود). */
+export async function fetchServerFavorites(): Promise<FavoriteEntry[]> {
+  const { API_URL } = await import("@/lib/api");
+  const { getUserToken } = await import("@/lib/auth");
+  const token = getUserToken();
+  if (!token) return [];
+  try {
+    const res = await fetch(`${API_URL}/api/v1/favorites`, {
+      headers: { Authorization: `Bearer ${token}` },
+    });
+    if (!res.ok) return [];
+    const rows = (await res.json()) as {
+      kind: "product" | "discount" | "store";
+      target_id: number;
+      label?: string | null;
+    }[];
+    return rows.map((r) => ({
+      key: `${r.kind === "product" ? "p" : r.kind === "discount" ? "d" : "s"}:${r.target_id}`,
+      kind: r.kind,
+      id: r.target_id,
+      label: r.label || "",
+      addedAt: Date.now(),
+    }));
+  } catch {
+    return [];
+  }
 }

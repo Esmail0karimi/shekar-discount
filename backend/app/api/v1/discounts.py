@@ -175,6 +175,18 @@ def change_discount_status(
 
     db.commit()
     db.refresh(d)
+
+    # اعلان به کاربران علاقه‌مند (خطای ارسال نباید API را از کار بیندازد)
+    if payload.status == DiscountStatus.ACTIVE and previous_status != DiscountStatus.ACTIVE:
+        try:
+            from app.services.notifier import notify_users_for_discount
+
+            notify_users_for_discount(db, d)
+        except Exception:  # noqa: BLE001
+            import logging
+
+            logging.getLogger("shekar.push").exception("push notify failed")
+
     return _to_out(d)
 
 

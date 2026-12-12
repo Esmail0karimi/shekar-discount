@@ -4,11 +4,29 @@ from sqlalchemy.orm import Session
 
 from app.core.database import get_db
 from app.core.deps import get_current_user
-from app.core.security import create_access_token, verify_password
-from app.models.user import User
-from app.schemas.auth import Token, UserOut
+from app.core.security import create_access_token, hash_password, verify_password
+from app.models.user import User, UserRole
+from app.schemas.auth import RegisterIn, Token, UserOut
 
 router = APIRouter()
+
+
+@router.post("/register", response_model=UserOut, status_code=status.HTTP_201_CREATED)
+def register(payload: RegisterIn, db: Session = Depends(get_db)) -> User:
+    """ثبت‌نام عمومی — نقش پیش‌فرض «بیننده»؛ فقط برای مشاهده و علاقه‌مندی/اعلان."""
+    if db.query(User).filter(User.username == payload.username).first():
+        raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail="نام کاربری تکراری است")
+    user = User(
+        username=payload.username,
+        password_hash=hash_password(payload.password),
+        full_name=payload.full_name,
+        role=UserRole.VIEWER,
+        is_active=True,
+    )
+    db.add(user)
+    db.commit()
+    db.refresh(user)
+    return user
 
 
 @router.post("/login", response_model=Token)

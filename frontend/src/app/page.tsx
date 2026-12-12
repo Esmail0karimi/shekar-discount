@@ -6,6 +6,7 @@ import type { Category, Discount, Store } from "@/lib/types";
 import { apiGet } from "@/lib/api";
 import DiscountCard from "@/components/DiscountCard";
 import LastUpdated from "@/components/LastUpdated";
+import NotifyButton from "@/components/NotifyButton";
 import { EmptyState, ErrorState, Loading } from "@/components/States";
 import { toFa } from "@/lib/format";
 
@@ -54,7 +55,7 @@ export default function HomePage() {
           قیمت محصولات را بین فروشگاه‌ها مقایسه کنید، تخفیف واقعی را از تبلیغاتی تشخیص دهید و بهترین خرید را
           انجام دهید.
         </p>
-        <div className="mt-4 flex flex-wrap gap-2 text-xs">
+        <div className="mt-4 flex flex-wrap items-center gap-3 text-xs">
           <span className="rounded-lg bg-white/15 px-2.5 py-1 font-bold">
             {toFa(stores.length)} فروشگاه فعال
           </span>
@@ -63,6 +64,9 @@ export default function HomePage() {
           </span>
           <span className="rounded-lg bg-white/15 px-2.5 py-1 font-bold">
             {toFa(categories.length)} دسته‌بندی
+          </span>
+          <span className="rounded-lg bg-white/15 p-1">
+            <NotifyButton className="[&_button]:bg-white/15 [&_button]:text-white [&_button]:hover:bg-white/25" />
           </span>
         </div>
       </section>

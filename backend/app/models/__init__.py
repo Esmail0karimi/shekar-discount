@@ -1,5 +1,6 @@
 from app.models.base import TimestampMixin, utcnow
 from app.models.discount import Discount, DiscountStatus, PriceRecord, VerificationStatus
+from app.models.engagement import Favorite, PushSubscription
 from app.models.product import Category, Product
 from app.models.review import ReviewItem, ReviewStatus
 from app.models.source import (
@@ -20,8 +21,10 @@ __all__ = [
     "Discount",
     "DiscountSource",
     "DiscountStatus",
+    "Favorite",
     "PriceRecord",
     "Product",
+    "PushSubscription",
     "ReviewItem",
     "ReviewStatus",
     "SourceStatus",

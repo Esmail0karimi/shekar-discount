@@ -75,3 +75,64 @@ const serwist = new Serwist({
 });
 
 serwist.addEventListeners();
+
+// ---------------------------------------------------------------- اعلان‌ها (Web Push)
+// فقط زمانی اجرا می‌شود که کاربر مجوز اعلان داده باشد (subscribe فقط با درخواست صریح)
+
+interface PushPayload {
+  title?: string;
+  body?: string;
+  url?: string;
+}
+
+const swScope = self as unknown as {
+  registration: {
+    showNotification(title: string, options?: Record<string, unknown>): Promise<void>;
+  };
+  clients: {
+    matchAll(options: {
+      type: string;
+      includeUncontrolled: boolean;
+    }): Promise<Array<{ focus?: () => Promise<unknown> }>>;
+    openWindow(url: string): Promise<unknown>;
+  };
+};
+
+self.addEventListener("push", (event: Event) => {
+  const pushEvent = event as Event & {
+    data?: { json(): PushPayload };
+    waitUntil(p: Promise<unknown>): void;
+  };
+  let data: PushPayload = {};
+  try {
+    data = pushEvent.data ? pushEvent.data.json() : {};
+  } catch {
+    data = {};
+  }
+  const title = data.title || "شکار تخفیف ساری";
+  pushEvent.waitUntil(
+    swScope.registration.showNotification(title, {
+      body: data.body || "",
+      icon: "/icons/icon-192.png",
+      badge: "/icons/icon-192.png",
+      data: { url: data.url || "/" },
+    })
+  );
+});
+
+self.addEventListener("notificationclick", (event: Event) => {
+  const notifEvent = event as Event & {
+    notification: { close(): void; data?: { url?: string } };
+    waitUntil(p: Promise<unknown>): void;
+  };
+  notifEvent.notification.close();
+  const url = notifEvent.notification.data?.url || "/";
+  notifEvent.waitUntil(
+    swScope.clients.matchAll({ type: "window", includeUncontrolled: true }).then((clientList) => {
+      for (const client of clientList) {
+        if (client.focus) return client.focus();
+      }
+      return swScope.clients.openWindow(url);
+    })
+  );
+});

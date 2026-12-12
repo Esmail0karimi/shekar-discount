@@ -27,6 +27,20 @@ def _job_collect_due() -> None:
         db.close()
 
 
+def _job_notify_ending_soon() -> None:
+    db = SessionLocal()
+    try:
+        from app.services.notifier import notify_ending_soon
+
+        sent = notify_ending_soon(db, hours=24)
+        if sent:
+            logger.info("ending-soon notifications sent: %s", sent)
+    except Exception:
+        logger.exception("ending-soon job failed")
+    finally:
+        db.close()
+
+
 def start_scheduler() -> None:
     if not settings.collector_enabled:
         logger.info("collector disabled by config")
@@ -38,6 +52,15 @@ def start_scheduler() -> None:
         trigger="interval",
         minutes=5,
         id="collect-due-sources",
+        replace_existing=True,
+        max_instances=1,
+        coalesce=True,
+    )
+    scheduler.add_job(
+        _job_notify_ending_soon,
+        trigger="interval",
+        hours=6,
+        id="notify-ending-soon",
         replace_existing=True,
         max_instances=1,
         coalesce=True,

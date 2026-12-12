@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { Discount, Product } from "@/lib/types";
 import { apiGet } from "@/lib/api";
-import { FavoriteEntry, getFavorites, subscribeFavorites } from "@/lib/favorites";
+import { getUserToken } from "@/lib/auth";
+import { FavoriteEntry, fetchServerFavorites, getFavorites, subscribeFavorites } from "@/lib/favorites";
 import { formatPrice, toFa } from "@/lib/format";
 import FavoriteButton from "@/components/FavoriteButton";
 import DiscountCard from "@/components/DiscountCard";
@@ -14,15 +15,31 @@ export default function FavoritesPage() {
   const [items, setItems] = useState<FavoriteEntry[]>([]);
   const [products, setProducts] = useState<Record<number, Product | null>>({});
   const [discounts, setDiscounts] = useState<Record<number, Discount | null>>({});
+  const [loggedIn, setLoggedIn] = useState(false);
 
   useEffect(() => {
-    setItems(getFavorites());
+    setLoggedIn(Boolean(getUserToken()));
+    async function load() {
+      if (getUserToken()) {
+        // همگام‌سازی داده محلی این دستگاه با حساب، سپس دریافت فهرست سرور
+        const { syncLocalFavorites } = await import("@/lib/favorites");
+        await syncLocalFavorites();
+        const server = await fetchServerFavorites();
+        if (server.length) {
+          setItems(server);
+          return;
+        }
+      }
+      setItems(getFavorites());
+    }
+    load();
     return subscribeFavorites(setItems);
   }, []);
 
   useEffect(() => {
     const productIds = items.filter((i) => i.kind === "product").map((i) => i.id);
     const discountIds = items.filter((i) => i.kind === "discount").map((i) => i.id);
+    const keys = items.map((i) => i.key).join(",");
 
     Promise.all(
       productIds.map((id) =>
@@ -35,7 +52,8 @@ export default function FavoritesPage() {
         apiGet<Discount>(`/discounts/${id}`).catch(() => null).then((d) => [id, d] as const)
       )
     ).then((pairs) => setDiscounts(Object.fromEntries(pairs)));
-  }, [items.length, items.map((i) => i.key).join(",")]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [items.map((i) => i.key).join(",")]);
 
   const productEntries = items.filter((i) => i.kind === "product");
   const discountEntries = items.filter((i) => i.kind === "discount");
