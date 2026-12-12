@@ -33,6 +33,45 @@ def create_category(
     return category
 
 
+@router.patch("/categories/{category_id}", response_model=CategoryOut)
+def update_category(
+    category_id: int,
+    payload: CategoryIn,
+    db: Session = Depends(get_db),
+    _: User = Depends(require_editor),
+) -> Category:
+    category = db.get(Category, category_id)
+    if category is None:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="دسته‌بندی یافت نشد")
+    if payload.slug != category.slug:
+        clash = db.query(Category).filter(Category.slug == payload.slug).first()
+        if clash:
+            raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail="اسلاگ تکراری است")
+    if payload.parent_id == category_id:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST, detail="دسته نمی‌تواند والد خودش باشد"
+        )
+    for key, value in payload.model_dump().items():
+        setattr(category, key, value)
+    db.commit()
+    db.refresh(category)
+    return category
+
+
+@router.delete("/categories/{category_id}", status_code=status.HTTP_204_NO_CONTENT)
+def delete_category(
+    category_id: int,
+    db: Session = Depends(get_db),
+    _: User = Depends(require_editor),
+) -> None:
+    """حذف منطقی: دسته غیرفعال می‌شود تا محصولاتش حذف نشوند."""
+    category = db.get(Category, category_id)
+    if category is None:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="دسته‌بندی یافت نشد")
+    category.is_active = False
+    db.commit()
+
+
 @router.get("/products", response_model=list[ProductOut])
 def list_products(
     q: str | None = Query(None, max_length=256),

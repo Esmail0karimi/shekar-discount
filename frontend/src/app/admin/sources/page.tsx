@@ -1,9 +1,9 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import type { Store } from "@/lib/types";
+import type { CollectorRun, Store } from "@/lib/types";
 import { apiGet } from "@/lib/api";
-import { adminRequest } from "@/lib/admin";
+import { adminGet, adminRequest } from "@/lib/admin";
 import { formatDateTime, timeAgo, toFa } from "@/lib/format";
 import { ErrorState, Loading } from "@/components/States";
 
@@ -59,6 +59,7 @@ const STATUS_LABEL: Record<string, { text: string; cls: string }> = {
 export default function AdminSourcesPage() {
   const [sources, setSources] = useState<Source[]>([]);
   const [stores, setStores] = useState<Store[]>([]);
+  const [runs, setRuns] = useState<CollectorRun[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
@@ -66,17 +67,20 @@ export default function AdminSourcesPage() {
   const [editingId, setEditingId] = useState<number | null>(null);
   const [busy, setBusy] = useState(false);
   const [runningId, setRunningId] = useState<number | null>(null);
+  const [showRuns, setShowRuns] = useState(false);
 
   const load = useCallback(async () => {
     setLoading(true);
     setError(null);
     try {
-      const [s, st] = await Promise.all([
+      const [s, st, r] = await Promise.all([
         apiGet<Source[]>("/sources"),
         apiGet<Store[]>("/stores", { active_only: "false" }),
+        adminGet<CollectorRun[]>("/collector-runs?limit=20").catch(() => [] as CollectorRun[]),
       ]);
       setSources(s);
       setStores(st);
+      setRuns(r);
     } catch (e) {
       setError(e instanceof Error ? e.message : "خطا در دریافت اطلاعات");
     } finally {
@@ -353,6 +357,47 @@ export default function AdminSourcesPage() {
           <div className="card p-6 text-center text-sm text-slate-500">منبعی ثبت نشده است</div>
         )}
       </div>
+
+      <section>
+        <div className="section-title">
+          <h2>لاگ آخرین اجراهای Collector</h2>
+          <button className="text-xs font-bold text-teal-700" onClick={() => setShowRuns((v) => !v)}>
+            {showRuns ? "بستن" : `نمایش (${toFa(runs.length)})`}
+          </button>
+        </div>
+        {showRuns && (
+          <div className="card divide-y divide-slate-100">
+            {runs.length === 0 && (
+              <p className="p-5 text-center text-sm text-slate-400">هنوز اجرایی ثبت نشده است</p>
+            )}
+            {runs.map((r) => (
+              <div key={r.id} className="flex flex-wrap items-start justify-between gap-2 p-3 text-xs">
+                <div className="min-w-0">
+                  <p className="font-bold text-slate-700">
+                    {r.source_name || `منبع #${r.source_id}`}
+                    {r.store_name ? ` — ${r.store_name}` : ""}
+                    <span
+                      className={`badge ms-2 ${
+                        r.status === "success"
+                          ? "bg-teal-50 text-teal-700"
+                          : r.status === "failed"
+                            ? "bg-rose-50 text-rose-600"
+                            : "bg-amber-50 text-amber-700"
+                      }`}
+                    >
+                      {r.status === "success" ? "موفق" : r.status === "failed" ? "ناموفق" : "جزئی"}
+                    </span>
+                  </p>
+                  <p className="mt-0.5 text-[11px] text-slate-400">
+                    {formatDateTime(r.started_at)} · یافت: {toFa(r.found_count)} · جدید: {toFa(r.new_count)}
+                    {r.error ? ` · ${r.error}` : ""}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
+      </section>
     </div>
   );
 }

@@ -61,12 +61,17 @@ export async function adminLogin(username: string, password: string): Promise<st
   return data.access_token as string;
 }
 
-export async function adminGetStats<T>(): Promise<T> {
+/** درخواست خواندنی با توکن مدیر */
+export async function adminGet<T>(path: string): Promise<T> {
   const token = getAdminToken();
   if (!token) throw new ApiError(401, "ابتدا وارد شوید");
-  const res = await fetch(`${API_URL}/api/v1/admin/stats`, {
+  const res = await fetch(`${API_URL}/api/v1${path}`, {
     headers: { Authorization: `Bearer ${token}` },
   });
   if (!res.ok) throw new ApiError(res.status, await readError(res));
   return (await res.json()) as T;
+}
+
+export async function adminGetStats<T>(): Promise<T> {
+  return adminGet<T>("/admin/stats");
 }

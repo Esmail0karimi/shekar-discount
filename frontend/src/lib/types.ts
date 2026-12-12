@@ -36,6 +36,8 @@ export interface Category {
   name: string;
   slug: string;
   icon?: string | null;
+  parent_id?: number | null;
+  is_active?: boolean;
 }
 
 export interface Product {
@@ -121,4 +123,46 @@ export interface ReviewItem {
   status: "pending" | "approved" | "rejected";
   notes?: string | null;
   created_at: string;
+}
+
+export interface AdminUser {
+  id: number;
+  username: string;
+  full_name?: string | null;
+  role: "admin" | "editor" | "viewer";
+  is_active: boolean;
+  created_at: string;
+}
+
+export interface CollectorRun {
+  id: number;
+  source_id: number;
+  source_name?: string | null;
+  store_name?: string | null;
+  started_at: string;
+  finished_at?: string | null;
+  status: "success" | "partial" | "failed";
+  found_count: number;
+  new_count: number;
+  error?: string | null;
+}
+
+export interface ReportData {
+  generated_at: string;
+  totals: Record<string, number>;
+  per_store: {
+    store_id: number;
+    store_name: string;
+    active_discounts: number;
+    total_discounts: number;
+  }[];
+  top_products: {
+    product_id: number;
+    product_name: string;
+    brand?: string | null;
+    active_discounts: number;
+    min_price?: number | null;
+  }[];
+  recent_runs: CollectorRun[];
+  unverified_discounts: number;
 }

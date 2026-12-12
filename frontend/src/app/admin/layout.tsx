@@ -9,7 +9,9 @@ const navItems = [
   { href: "/admin", label: "داشبورد" },
   { href: "/admin/stores", label: "فروشگاه‌ها" },
   { href: "/admin/products", label: "محصولات" },
+  { href: "/admin/categories", label: "دسته‌بندی‌ها" },
   { href: "/admin/sources", label: "منابع اطلاعاتی" },
+  { href: "/admin/users", label: "کاربران" },
 ];
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
