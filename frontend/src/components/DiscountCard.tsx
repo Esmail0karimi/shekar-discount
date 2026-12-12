@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Discount } from "@/lib/types";
 import { daysLeft, formatDate, formatPrice, toFa } from "@/lib/format";
+import FavoriteButton from "@/components/FavoriteButton";
 
 export default function DiscountCard({ discount }: { discount: Discount }) {
   const percent = discount.computed_percent ?? discount.discount_percent ?? 0;
@@ -17,6 +18,21 @@ export default function DiscountCard({ discount }: { discount: Discount }) {
         )}
         {discount.verification === "unverified" && (
           <span className="badge absolute end-3 top-3 bg-amber-100 text-amber-800">تأییدنشده</span>
+        )}
+        {discount.product_id ? (
+          <FavoriteButton
+            kind="product"
+            id={discount.product_id}
+            label={discount.product_name || discount.name}
+            className="absolute bottom-3 end-3"
+          />
+        ) : (
+          <FavoriteButton
+            kind="discount"
+            id={discount.id}
+            label={discount.name}
+            className="absolute bottom-3 end-3"
+          />
         )}
       </div>
       <div className="flex flex-1 flex-col p-3">

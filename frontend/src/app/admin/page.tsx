@@ -2,11 +2,10 @@
 
 import { useCallback, useEffect, useState } from "react";
 import type { DashboardStats, Discount, ReviewItem } from "@/lib/types";
-import { API_URL, apiGet, apiPatch, apiPost, ApiError } from "@/lib/api";
+import { apiGet } from "@/lib/api";
+import { adminGetStats, adminLogin, adminRequest, getAdminToken } from "@/lib/admin";
 import { formatDateTime, formatPrice, toFa } from "@/lib/format";
 import { ErrorState, Loading } from "@/components/States";
-
-const TOKEN_KEY = "shekar-admin-token";
 
 type Tab = "dashboard" | "discounts" | "review";
 
@@ -26,21 +25,19 @@ export default function AdminPage() {
   const [busyId, setBusyId] = useState<number | null>(null);
 
   useEffect(() => {
-    setToken(localStorage.getItem(TOKEN_KEY));
+    setToken(getAdminToken());
   }, []);
 
-  const load = useCallback(async (activeToken: string) => {
+  const load = useCallback(async () => {
     setLoading(true);
     setError(null);
     try {
-      const [d, r] = await Promise.all([
+      const [s, d, r] = await Promise.all([
+        adminGetStats<DashboardStats>(),
         apiGet<Discount[]>("/discounts", { status: "pending", limit: 50 }),
         apiGet<ReviewItem[]>("/review-queue", { status_filter: "pending" }).catch(() => [] as ReviewItem[]),
       ]);
-      const statsRes = await fetch(`${API_URL}/api/v1/admin/stats`, {
-        headers: { Authorization: `Bearer ${activeToken}` },
-      });
-      if (statsRes.ok) setStats(await statsRes.json());
+      setStats(s);
       setPending(d);
       setReviews(r);
     } catch (e) {
@@ -51,7 +48,7 @@ export default function AdminPage() {
   }, []);
 
   useEffect(() => {
-    if (token) load(token);
+    if (token) load();
   }, [token, load]);
 
   async function login(e: React.FormEvent) {
@@ -59,53 +56,34 @@ export default function AdminPage() {
     setLoggingIn(true);
     setLoginError(null);
     try {
-      const body = new URLSearchParams({ username, password });
-      const res = await fetch(`${API_URL}/api/v1/auth/login`, {
-        method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body,
-      });
-      if (!res.ok) {
-        const data = await res.json().catch(() => ({}));
-        throw new Error(data.detail || "ورود ناموفق بود");
-      }
-      const data = await res.json();
-      localStorage.setItem(TOKEN_KEY, data.access_token);
-      setToken(data.access_token);
-    } catch (e) {
-      setLoginError(e instanceof Error ? e.message : "خطا در ورود");
+      await adminLogin(username, password);
+      setToken(getAdminToken());
+    } catch (err) {
+      setLoginError(err instanceof Error ? err.message : "خطا در ورود");
     } finally {
       setLoggingIn(false);
     }
   }
 
-  function logout() {
-    localStorage.removeItem(TOKEN_KEY);
-    setToken(null);
-    setStats(null);
-  }
-
   async function decideDiscount(id: number, status: "active" | "rejected") {
-    if (!token) return;
     setBusyId(id);
     try {
-      await apiPatch(`/discounts/${id}/status`, { status }, token);
+      await adminRequest("PATCH", `/discounts/${id}/status`, { status });
       setPending((list) => list.filter((d) => d.id !== id));
     } catch (e) {
-      alert(e instanceof ApiError ? e.message : "خطا در انجام عملیات");
+      alert(e instanceof Error ? e.message : "خطا در انجام عملیات");
     } finally {
       setBusyId(null);
     }
   }
 
   async function decideReview(id: number, decision: "approved" | "rejected") {
-    if (!token) return;
     setBusyId(id);
     try {
-      await apiPost(`/review-queue/${id}/decision`, { decision }, token);
+      await adminRequest("POST", `/review-queue/${id}/decision`, { decision });
       setReviews((list) => list.filter((r) => r.id !== id));
     } catch (e) {
-      alert(e instanceof ApiError ? e.message : "خطا در انجام عملیات");
+      alert(e instanceof Error ? e.message : "خطا در انجام عملیات");
     } finally {
       setBusyId(null);
     }
@@ -113,7 +91,7 @@ export default function AdminPage() {
 
   if (!token) {
     return (
-      <form onSubmit={login} className="card mx-auto mt-10 max-w-sm space-y-3 p-6">
+      <form onSubmit={login} className="card mx-auto mt-6 max-w-sm space-y-3 p-6">
         <h1 className="text-lg font-black text-slate-800">ورود به پنل مدیریت</h1>
         <input
           className="input"
@@ -149,13 +127,6 @@ export default function AdminPage() {
 
   return (
     <div className="space-y-4">
-      <div className="flex items-center justify-between">
-        <h1 className="text-lg font-black text-slate-800">پنل مدیریت</h1>
-        <button onClick={logout} className="btn-ghost text-xs">
-          خروج
-        </button>
-      </div>
-
       <div className="flex flex-wrap gap-2">
         {tabs.map((t) => (
           <button
@@ -171,7 +142,7 @@ export default function AdminPage() {
       </div>
 
       {loading && <Loading />}
-      {error && <ErrorState message={error} onRetry={() => token && load(token)} />}
+      {error && <ErrorState message={error} onRetry={load} />}
 
       {!loading && tab === "dashboard" && stats && (
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
@@ -217,7 +188,9 @@ export default function AdminPage() {
                   </p>
                   <p className="mt-1 text-[11px]">
                     <span
-                      className={`badge ${d.verification === "verified" ? "bg-teal-50 text-teal-700" : "bg-amber-50 text-amber-700"}`}
+                      className={`badge ${
+                        d.verification === "verified" ? "bg-teal-50 text-teal-700" : "bg-amber-50 text-amber-700"
+                      }`}
                     >
                       {d.verification === "verified" ? "قیمت‌ها اعتبارسنجی شده" : "نیازمند دقت"}
                     </span>

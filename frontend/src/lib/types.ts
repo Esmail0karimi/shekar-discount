@@ -51,6 +51,7 @@ export interface Product {
   unit?: string | null;
   description?: string | null;
   is_active: boolean;
+  merged_into_id?: number | null;
 }
 
 export interface Discount {

@@ -8,6 +8,8 @@ const navItems = [
   { href: "/", label: "خانه" },
   { href: "/products", label: "محصولات" },
   { href: "/stores", label: "فروشگاه‌ها" },
+  { href: "/map", label: "نقشه" },
+  { href: "/favorites", label: "علاقه‌مندی" },
 ];
 
 export default function Header() {

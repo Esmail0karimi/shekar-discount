@@ -67,6 +67,8 @@ def seed_demo() -> None:
                 store_id=demo_store.id,
                 name="شعبه مرکزی (آزمایشی)",
                 address="ساری، خیابان نمونه، پلاک ۱",
+                lat=36.5655,  # مختصات آزمایشی (نزدیک مرکز ساری)
+                lng=53.0589,
                 is_active=True,
             )
         )

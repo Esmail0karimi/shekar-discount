@@ -6,6 +6,7 @@ import type { Discount, PriceHistoryPoint, PriceRecord, Product, Store } from "@
 import { apiGet } from "@/lib/api";
 import { formatDate, formatPrice, formatDateTime, toFa } from "@/lib/format";
 import DiscountCard from "@/components/DiscountCard";
+import FavoriteButton from "@/components/FavoriteButton";
 import { ErrorState, Loading } from "@/components/States";
 
 export default function ProductDetailPage({ params }: { params: Promise<{ id: string }> }) {
@@ -69,7 +70,10 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
             )}
           </div>
           <div className="min-w-0 flex-1">
-            <h1 className="text-xl font-black text-slate-800">{product.name}</h1>
+            <div className="flex items-start justify-between gap-2">
+              <h1 className="text-xl font-black text-slate-800">{product.name}</h1>
+              <FavoriteButton kind="product" id={product.id} label={product.name} />
+            </div>
             <p className="mt-1 text-sm text-slate-500">
               {product.brand && <span className="font-bold">{product.brand}</span>}
               {product.weight ? ` · وزن: ${toFa(product.weight)} ${product.unit || ""}` : ""}
