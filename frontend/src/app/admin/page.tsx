@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import type { DashboardStats, Discount, ReviewItem } from "@/lib/types";
-import { apiGet, apiPatch, apiPost, ApiError } from "@/lib/api";
+import { API_URL, apiGet, apiPatch, apiPost, ApiError } from "@/lib/api";
 import { formatDateTime, formatPrice, toFa } from "@/lib/format";
 import { ErrorState, Loading } from "@/components/States";
 
@@ -37,7 +37,7 @@ export default function AdminPage() {
         apiGet<Discount[]>("/discounts", { status: "pending", limit: 50 }),
         apiGet<ReviewItem[]>("/review-queue", { status_filter: "pending" }).catch(() => [] as ReviewItem[]),
       ]);
-      const statsRes = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000"}/api/v1/admin/stats`, {
+      const statsRes = await fetch(`${API_URL}/api/v1/admin/stats`, {
         headers: { Authorization: `Bearer ${activeToken}` },
       });
       if (statsRes.ok) setStats(await statsRes.json());
@@ -60,7 +60,7 @@ export default function AdminPage() {
     setLoginError(null);
     try {
       const body = new URLSearchParams({ username, password });
-      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000"}/api/v1/auth/login`, {
+      const res = await fetch(`${API_URL}/api/v1/auth/login`, {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
         body,

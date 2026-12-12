@@ -1,4 +1,6 @@
-const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000";
+// در محیط توسعه مقدار از .env.local می‌آید؛ در استقرار (Docker) خالی است
+// تا درخواست‌ها نسبت به دامنه فعلی ارسال و توسط Nginx به Backend هدایت شوند.
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "";
 
 let lastUpdated: Date | null = null;
 const listeners = new Set<(d: Date | null) => void>();
@@ -26,7 +28,8 @@ export class ApiError extends Error {
 }
 
 export async function apiGet<T>(path: string, params?: Record<string, string | number | undefined>): Promise<T> {
-  const url = new URL(`/api/v1${path}`, API_URL);
+  const origin = typeof window !== "undefined" ? window.location.origin : "http://localhost:3000";
+  const url = new URL(`${API_URL}/api/v1${path}`, origin);
   if (params) {
     Object.entries(params).forEach(([k, v]) => {
       if (v !== undefined && v !== "") url.searchParams.set(k, String(v));
