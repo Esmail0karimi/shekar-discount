@@ -5,6 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "node scripts/pages-postbuild.mjs",
+    "build:pages": "node scripts/pages-postbuild.mjs",
     "start": "next start"
   },
   "dependencies": {

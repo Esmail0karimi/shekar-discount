@@ -4,17 +4,20 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import InstallPrompt from "@/components/InstallPrompt";
 import OfflineBanner from "@/components/OfflineBanner";
+import SWRegister from "@/components/SWRegister";
+
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 export const metadata: Metadata = {
   title: "شکار تخفیف ساری | مقایسه تخفیف فروشگاه‌ها",
   description:
     "سامانه جمع‌آوری و مقایسه تخفیف‌های فروشگاه‌ها و هایپرمارکت‌های شهر ساری — قیمت‌ها را مقایسه کنید و بهترین خرید را انجام دهید.",
-  manifest: "/manifest.webmanifest",
+  manifest: `${BASE_PATH}/manifest.webmanifest`,
   icons: {
-    apple: "/icons/apple-touch-icon.png",
+    apple: `${BASE_PATH}/icons/apple-touch-icon.png`,
     icon: [
-      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
-      { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+      { url: `${BASE_PATH}/icons/icon-192.png`, sizes: "192x192", type: "image/png" },
+      { url: `${BASE_PATH}/icons/icon-512.png`, sizes: "512x512", type: "image/png" },
     ],
   },
   appleWebApp: {
@@ -36,6 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="fa" dir="rtl">
       <body className="min-h-screen">
+        <SWRegister />
         <OfflineBanner />
         <Header />
         <InstallPrompt />

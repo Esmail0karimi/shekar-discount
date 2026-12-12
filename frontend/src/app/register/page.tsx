@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { FormEvent, useState } from "react";
 import { loginUser, registerUser } from "@/lib/auth";
 import { syncLocalFavorites } from "@/lib/favorites";
+import { DEMO_MODE } from "@/lib/demo";
 
 export default function RegisterPage() {
   const router = useRouter();
@@ -13,6 +14,17 @@ export default function RegisterPage() {
   const [fullName, setFullName] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+
+  if (DEMO_MODE) {
+    return (
+      <div className="card mx-auto mt-8 max-w-sm p-6 text-center">
+        <h1 className="text-lg font-black text-slate-800">ثبت‌نام در نسخه دمو غیرفعال است</h1>
+        <p className="mt-2 text-xs leading-6 text-slate-500">
+          این نسخه روی GitHub Pages فقط برای مشاهده عمومی ساخته شده است.
+        </p>
+      </div>
+    );
+  }
 
   async function submit(e: FormEvent) {
     e.preventDefault();

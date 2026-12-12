@@ -5,6 +5,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, FormEvent, useState } from "react";
 import { loginUser } from "@/lib/auth";
 import { syncLocalFavorites } from "@/lib/favorites";
+import { DEMO_MODE } from "@/lib/demo";
 
 function LoginContent() {
   const router = useRouter();
@@ -14,6 +15,18 @@ function LoginContent() {
   const [password, setPassword] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+
+  if (DEMO_MODE) {
+    return (
+      <div className="card mx-auto mt-8 max-w-sm p-6 text-center">
+        <h1 className="text-lg font-black text-slate-800">ورود در نسخه دمو غیرفعال است</h1>
+        <p className="mt-2 text-xs leading-6 text-slate-500">
+          نسخه GitHub Pages فقط مشاهده عمومی با داده آزمایشی را پشتیبانی می‌کند. حساب کاربری و
+          علاقه‌مندی همگام به Backend واقعی نیاز دارد.
+        </p>
+      </div>
+    );
+  }
 
   async function submit(e: FormEvent) {
     e.preventDefault();

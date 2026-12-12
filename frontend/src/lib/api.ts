@@ -28,6 +28,12 @@ export class ApiError extends Error {
 }
 
 export async function apiGet<T>(path: string, params?: Record<string, string | number | undefined>): Promise<T> {
+  if (process.env.NEXT_PUBLIC_DEMO === "1") {
+    const { demoGet } = await import("@/lib/demoApi");
+    const result = await demoGet<T>(path, params);
+    markUpdated();
+    return result;
+  }
   const origin = typeof window !== "undefined" ? window.location.origin : "http://localhost:3000";
   const url = new URL(`${API_URL}/api/v1${path}`, origin);
   if (params) {
@@ -56,6 +62,9 @@ export async function apiGet<T>(path: string, params?: Record<string, string | n
 }
 
 export async function apiPost<T>(path: string, body?: unknown, token?: string): Promise<T> {
+  if (process.env.NEXT_PUBLIC_DEMO === "1") {
+    throw new ApiError(403, "در نسخه دمو GitHub Pages فقط مشاهده عمومی فعال است");
+  }
   const res = await fetch(`${API_URL}/api/v1${path}`, {
     method: "POST",
     headers: {
@@ -78,6 +87,9 @@ export async function apiPost<T>(path: string, body?: unknown, token?: string): 
 }
 
 export async function apiPatch<T>(path: string, body: unknown, token: string): Promise<T> {
+  if (process.env.NEXT_PUBLIC_DEMO === "1") {
+    throw new ApiError(403, "در نسخه دمو GitHub Pages فقط مشاهده عمومی فعال است");
+  }
   const res = await fetch(`${API_URL}/api/v1${path}`, {
     method: "PATCH",
     headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },

@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import type { DashboardStats, Discount, ReportData, ReviewItem } from "@/lib/types";
 import { apiGet } from "@/lib/api";
 import { adminGet, adminGetStats, adminLogin, adminRequest, getAdminToken } from "@/lib/admin";
+import { DEMO_MODE } from "@/lib/demo";
 import { formatDateTime, formatPrice, toFa } from "@/lib/format";
 import { ErrorState, Loading } from "@/components/States";
 
@@ -100,6 +101,18 @@ export default function AdminPage() {
     } finally {
       setBusyId(null);
     }
+  }
+
+  if (DEMO_MODE) {
+    return (
+      <div className="card mx-auto mt-8 max-w-lg p-8 text-center">
+        <h1 className="text-lg font-black text-slate-800">پنل مدیریت در نسخه دمو غیرفعال است</h1>
+        <p className="mt-2 text-sm leading-7 text-slate-500">
+          این نسخه روی GitHub Pages فقط بخش‌های عمومی را با داده آزمایشی نشان می‌دهد. پنل مدیریت،
+          جمع‌آوری داده و OCR به Backend واقعی نیاز دارند.
+        </p>
+      </div>
+    );
   }
 
   if (!token) {

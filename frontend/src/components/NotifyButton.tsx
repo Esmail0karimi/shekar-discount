@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { API_URL } from "@/lib/api";
 import { getUserToken } from "@/lib/auth";
+import { DEMO_MODE } from "@/lib/demo";
 
 function urlBase64ToUint8Array(base64String: string): Uint8Array<ArrayBuffer> {
   const padding = "=".repeat((4 - (base64String.length % 4)) % 4);
@@ -92,6 +93,14 @@ export default function NotifyButton({ className = "" }: { className?: string })
     } catch {
       setState("on");
     }
+  }
+
+  if (DEMO_MODE) {
+    return (
+      <span className={`text-[11px] text-white/70 ${className}`}>
+        اعلان‌ها در نسخه دمو GitHub Pages غیرفعال است
+      </span>
+    );
   }
 
   if (state === "unsupported") {
