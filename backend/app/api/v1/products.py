@@ -144,6 +144,17 @@ def delete_product(
     db.commit()
 
 
+@router.get("/products/{product_id}/insights")
+def product_insights(product_id: int, db: Session = Depends(get_db)) -> dict:
+    """آمار مقایسه، روند قیمت و داوری تخفیف‌های فعال (واقعی/تبلیغاتی)."""
+    from app.services.insights import compute_insights
+
+    result = compute_insights(db, product_id)
+    if result is None:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="محصول یافت نشد")
+    return result
+
+
 @router.post("/products/{product_id}/merge", response_model=ProductOut)
 def merge_product(
     product_id: int,

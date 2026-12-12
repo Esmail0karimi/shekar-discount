@@ -133,7 +133,46 @@ def change_discount_status(
     d = db.get(Discount, discount_id)
     if d is None:
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="تخفیف یافت نشد")
+    previous_status = d.status
     d.status = payload.status
+
+    # با فعال شدن تخفیف دارای محصول و قیمت، قیمت در تاریخچه ثبت می‌شود
+    if (
+        payload.status == DiscountStatus.ACTIVE
+        and previous_status != DiscountStatus.ACTIVE
+        and d.product_id
+        and d.new_price
+    ):
+        from datetime import datetime, timedelta, timezone
+
+        from app.models.discount import PriceRecord
+
+        cutoff = datetime.now(timezone.utc) - timedelta(hours=24)
+        recent = (
+            db.query(PriceRecord)
+            .filter(
+                PriceRecord.product_id == d.product_id,
+                PriceRecord.store_id == d.store_id,
+                PriceRecord.branch_id == d.branch_id,
+                PriceRecord.recorded_at >= cutoff,
+                PriceRecord.price == d.new_price,
+            )
+            .first()
+        )
+        if recent is None:
+            db.add(
+                PriceRecord(
+                    product_id=d.product_id,
+                    store_id=d.store_id,
+                    branch_id=d.branch_id,
+                    price=d.new_price,
+                    previous_price=d.old_price,
+                    source=f"discount:{d.id}",
+                    verification=d.verification,
+                    recorded_at=datetime.now(timezone.utc),
+                )
+            )
+
     db.commit()
     db.refresh(d)
     return _to_out(d)

@@ -120,10 +120,61 @@ def seed_demo() -> None:
         db.close()
 
 
+def seed_price_history() -> None:
+    """داده آزمایشی برچسب‌دار: ۳۰ روز تاریخچه قیمت برای نمودار (نه اطلاعات واقعی)."""
+    import random
+    from datetime import datetime, timedelta, timezone
+
+    from app.models.discount import PriceRecord, VerificationStatus
+    from app.models.store import Store
+
+    init_db()
+    db = SessionLocal()
+    try:
+        products = db.query(Product).filter(Product.is_active.is_(True)).all()
+        stores = db.query(Store).filter(Store.is_active.is_(True)).all()
+        if not products or not stores:
+            print("seed-price-history skipped: no products/stores")
+            return
+        existing = db.query(PriceRecord).filter(PriceRecord.source == "demo-seed").count()
+        if existing:
+            print(f"seed-price-history skipped: {existing} demo records already exist")
+            return
+
+        rng = random.Random(42)
+        now = datetime.now(timezone.utc)
+        added = 0
+        for product in products:
+            base = 1_000_000
+            for store in stores[:2]:
+                price = float(base * rng.uniform(0.9, 1.1))
+                for days_ago in range(30, -1, -1):
+                    # تغییرات کوچک روزانه + یک «تخفیف» اخیر برای بعضی ترکیب‌ها
+                    price *= rng.uniform(0.985, 1.015)
+                    if days_ago <= 7 and product.id % 2 == store.id % 2:
+                        price *= 0.9  # افت اخیر قیمت (آزمایشی)
+                    recorded = now - timedelta(days=days_ago)
+                    db.add(
+                        PriceRecord(
+                            product_id=product.id,
+                            store_id=store.id,
+                            price=round(price, -3),
+                            recorded_at=recorded,
+                            source="demo-seed",
+                            verification=VerificationStatus.VERIFIED,
+                        )
+                    )
+                    added += 1
+        db.commit()
+        print(f"seed-price-history: {added} test price records added (labelled demo-seed)")
+    finally:
+        db.close()
+
+
 def main() -> None:
-    commands = {"init-db": init_db, "seed-demo": seed_demo}
+    commands = {"init-db": init_db, "seed-demo": seed_demo, "seed-price-history": seed_price_history}
     if len(sys.argv) < 2 or sys.argv[1] not in commands:
-        print("usage: python -m app.cli [init-db|seed-demo]")
+        print("usage: python -m app.cli [init-db|seed-demo|seed-price-history]")
         sys.exit(1)
     commands[sys.argv[1]]()
 
