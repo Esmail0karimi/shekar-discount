@@ -42,5 +42,13 @@ jobs:
             echo "No data changes"
           else
             git commit -m "chore(data): auto-collection $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            git push
+            for i in 1 2 3; do
+              if git push; then
+                echo "push ok"
+                break
+              fi
+              echo "push rejected, rebasing (attempt $i)"
+              git pull --rebase origin main || exit 1
+              sleep 5
+            done
           fi
