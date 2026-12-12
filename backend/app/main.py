@@ -36,6 +36,17 @@ app.add_middleware(
 
 app.include_router(api_router, prefix="/api/v1")
 
+# سرو امن تصاویر آپلودشده (فقط پوشه uploads — نام فایل‌ها uuid است)
+from pathlib import Path  # noqa: E402
+
+from fastapi.staticfiles import StaticFiles  # noqa: E402
+
+from app.core.config import settings  # noqa: E402
+
+_upload_dir = Path(settings.upload_dir)
+_upload_dir.mkdir(parents=True, exist_ok=True)
+app.mount("/uploads", StaticFiles(directory=str(_upload_dir)), name="uploads")
+
 
 @app.get("/health", tags=["health"])
 def health() -> dict:

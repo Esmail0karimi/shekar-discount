@@ -21,7 +21,11 @@ class Settings(BaseSettings):
 
     collector_enabled: bool = True
     upload_dir: str = "./data/uploads"
-    ocr_engine: str = "none"
+    ocr_engine: str = "auto"  # auto | tesseract | none
+    tesseract_cmd: str = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+    tessdata_dir: str = "./vendor/tessdata"
+    ocr_lang: str = "fas+eng"
+    max_upload_mb: int = 8
 
 
 @lru_cache

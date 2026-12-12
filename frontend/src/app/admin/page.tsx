@@ -340,8 +340,18 @@ export default function AdminPage() {
           {reviews.map((r) => (
             <div key={r.id} className="card p-4">
               <div className="flex flex-wrap items-start justify-between gap-3">
-                <div className="min-w-0">
+                <div className="min-w-0 flex-1">
                   <p className="text-sm font-extrabold text-slate-800">{r.title}</p>
+                  {r.image_url && (
+                    <a href={r.image_url} target="_blank" rel="noreferrer" className="mt-2 inline-block">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={r.image_url}
+                        alt="تصویر مورد بررسی"
+                        className="h-28 rounded-lg object-cover ring-1 ring-slate-200"
+                      />
+                    </a>
+                  )}
                   <pre className="mt-1 max-h-32 overflow-auto rounded-lg bg-slate-50 p-2 text-[11px] text-slate-500">
                     {r.payload}
                   </pre>

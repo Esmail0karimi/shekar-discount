@@ -11,6 +11,7 @@ const navItems = [
   { href: "/admin/products", label: "محصولات" },
   { href: "/admin/categories", label: "دسته‌بندی‌ها" },
   { href: "/admin/sources", label: "منابع اطلاعاتی" },
+  { href: "/admin/ocr", label: "OCR تصاویر" },
   { href: "/admin/users", label: "کاربران" },
 ];
 
