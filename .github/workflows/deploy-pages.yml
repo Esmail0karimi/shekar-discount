@@ -3,6 +3,10 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  # داده‌های جمع‌آوری‌شده با توکن Actions، رویداد push نمی‌دهند؛ زنجیره با workflow_run کامل می‌شود
+  workflow_run:
+    workflows: ["Collect store data"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -16,6 +20,10 @@ concurrency:
 
 jobs:
   build:
+    # فقط وقتی جمع‌آوری موفق بوده (یا push انسانی/دستی) اجرا شود
+    if: >
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
