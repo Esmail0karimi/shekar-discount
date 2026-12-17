@@ -1,6 +1,6 @@
 {
  "_note": "داده آزمایشی و برچسب‌دار — صرفاً برای نمایش عمومی رابط کاربری در GitHub Pages. این اطلاعات واقعی فروشگاه‌ها نیست.",
- "_generated_at": "2026-12-16T17:13:45.635526+00:00",
+ "_generated_at": "2026-12-17T00:04:13.071551+00:00",
  "stores": [
   {
    "id": 1,
@@ -43,7 +43,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.739882",
+   "last_checked_at": "2026-12-17T00:03:51.271418",
    "branches": []
   },
   {
@@ -59,7 +59,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.740204",
+   "last_checked_at": "2026-12-17T00:03:51.271776",
    "branches": []
   },
   {
@@ -75,7 +75,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.740464",
+   "last_checked_at": "2026-12-17T00:03:51.272033",
    "branches": []
   },
   {
@@ -91,7 +91,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.740690",
+   "last_checked_at": "2026-12-17T00:03:51.272257",
    "branches": []
   },
   {
@@ -107,7 +107,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.740913",
+   "last_checked_at": "2026-12-17T00:03:51.272501",
    "branches": []
   },
   {
@@ -123,7 +123,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.741117",
+   "last_checked_at": "2026-12-17T00:03:51.272718",
    "branches": []
   },
   {
@@ -139,7 +139,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.741457",
+   "last_checked_at": "2026-12-17T00:03:51.273062",
    "branches": []
   },
   {
@@ -155,7 +155,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.741672",
+   "last_checked_at": "2026-12-17T00:03:51.273290",
    "branches": []
   },
   {
@@ -171,7 +171,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.741881",
+   "last_checked_at": "2026-12-17T00:03:51.273525",
    "branches": []
   },
   {
@@ -187,7 +187,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.742073",
+   "last_checked_at": "2026-12-17T00:03:51.273736",
    "branches": []
   },
   {
@@ -203,7 +203,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.742297",
+   "last_checked_at": "2026-12-17T00:03:51.273930",
    "branches": []
   },
   {
@@ -219,7 +219,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.742495",
+   "last_checked_at": "2026-12-17T00:03:51.274121",
    "branches": []
   },
   {
@@ -235,7 +235,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.742690",
+   "last_checked_at": "2026-12-17T00:03:51.274317",
    "branches": []
   },
   {
@@ -251,7 +251,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.742885",
+   "last_checked_at": "2026-12-17T00:03:51.274530",
    "branches": []
   },
   {
@@ -267,7 +267,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.743080",
+   "last_checked_at": "2026-12-17T00:03:51.274743",
    "branches": []
   },
   {
@@ -283,7 +283,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.743290",
+   "last_checked_at": "2026-12-17T00:03:51.274942",
    "branches": []
   },
   {
@@ -299,7 +299,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.743491",
+   "last_checked_at": "2026-12-17T00:03:51.275142",
    "branches": []
   },
   {
@@ -315,7 +315,7 @@
    "lng": null,
    "is_active": true,
    "branch_count": 0,
-   "last_checked_at": "2026-12-16T17:13:26.743681",
+   "last_checked_at": "2026-12-17T00:03:51.275341",
    "branches": []
   }
  ],
@@ -396,7 +396,7 @@
    "status": "active",
    "verification": "verified",
    "conditions": null,
-   "created_at": "2026-12-16T17:13:26.692368",
+   "created_at": "2026-12-17T00:03:51.111620",
    "store_name": "فروشگاه آزمایشی دمو",
    "branch_name": null,
    "product_name": "برنج طارم",
@@ -407,434 +407,434 @@
  "price_history": {
   "1": [
    {
-    "recorded_at": "2026-11-16T17:13:26.755781",
+    "recorded_at": "2026-11-17T00:03:51.288128",
     "price": 1013000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-16T17:13:26.755781",
+    "recorded_at": "2026-11-17T00:03:51.288128",
     "price": 1022000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-17T17:13:26.755781",
+    "recorded_at": "2026-11-18T00:03:51.288128",
     "price": 1006000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-17T17:13:26.755781",
+    "recorded_at": "2026-11-18T00:03:51.288128",
     "price": 1018000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-18T17:13:26.755781",
+    "recorded_at": "2026-11-19T00:03:51.288128",
     "price": 998000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-18T17:13:26.755781",
+    "recorded_at": "2026-11-19T00:03:51.288128",
     "price": 1019000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-19T17:13:26.755781",
+    "recorded_at": "2026-11-20T00:03:51.288128",
     "price": 1005000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-19T17:13:26.755781",
+    "recorded_at": "2026-11-20T00:03:51.288128",
     "price": 1029000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-20T17:13:26.755781",
+    "recorded_at": "2026-11-21T00:03:51.288128",
     "price": 1010000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-20T17:13:26.755781",
+    "recorded_at": "2026-11-21T00:03:51.288128",
     "price": 1033000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-21T17:13:26.755781",
+    "recorded_at": "2026-11-22T00:03:51.288128",
     "price": 1022000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-21T17:13:26.755781",
+    "recorded_at": "2026-11-22T00:03:51.288128",
     "price": 1044000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-22T17:13:26.755781",
+    "recorded_at": "2026-11-23T00:03:51.288128",
     "price": 1010000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-22T17:13:26.755781",
+    "recorded_at": "2026-11-23T00:03:51.288128",
     "price": 1047000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-23T17:13:26.755781",
+    "recorded_at": "2026-11-24T00:03:51.288128",
     "price": 1007000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-23T17:13:26.755781",
+    "recorded_at": "2026-11-24T00:03:51.288128",
     "price": 1053000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-24T17:13:26.755781",
+    "recorded_at": "2026-11-25T00:03:51.288128",
     "price": 993000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-24T17:13:26.755781",
+    "recorded_at": "2026-11-25T00:03:51.288128",
     "price": 1039000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-25T17:13:26.755781",
+    "recorded_at": "2026-11-26T00:03:51.288128",
     "price": 985000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-25T17:13:26.755781",
+    "recorded_at": "2026-11-26T00:03:51.288128",
     "price": 1030000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-26T17:13:26.755781",
+    "recorded_at": "2026-11-27T00:03:51.288128",
     "price": 985000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-26T17:13:26.755781",
+    "recorded_at": "2026-11-27T00:03:51.288128",
     "price": 1024000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-27T17:13:26.755781",
+    "recorded_at": "2026-11-28T00:03:51.288128",
     "price": 971000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-27T17:13:26.755781",
+    "recorded_at": "2026-11-28T00:03:51.288128",
     "price": 1011000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-28T17:13:26.755781",
+    "recorded_at": "2026-11-29T00:03:51.288128",
     "price": 962000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-28T17:13:26.755781",
+    "recorded_at": "2026-11-29T00:03:51.288128",
     "price": 1003000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-29T17:13:26.755781",
+    "recorded_at": "2026-11-30T00:03:51.288128",
     "price": 966000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-29T17:13:26.755781",
+    "recorded_at": "2026-11-30T00:03:51.288128",
     "price": 991000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-30T17:13:26.755781",
+    "recorded_at": "2026-12-01T00:03:51.288128",
     "price": 968000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-30T17:13:26.755781",
+    "recorded_at": "2026-12-01T00:03:51.288128",
     "price": 984000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-01T17:13:26.755781",
+    "recorded_at": "2026-12-02T00:03:51.288128",
     "price": 960000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-01T17:13:26.755781",
+    "recorded_at": "2026-12-02T00:03:51.288128",
     "price": 988000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-02T17:13:26.755781",
+    "recorded_at": "2026-12-03T00:03:51.288128",
     "price": 962000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-02T17:13:26.755781",
+    "recorded_at": "2026-12-03T00:03:51.288128",
     "price": 984000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-03T17:13:26.755781",
+    "recorded_at": "2026-12-04T00:03:51.288128",
     "price": 971000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-03T17:13:26.755781",
+    "recorded_at": "2026-12-04T00:03:51.288128",
     "price": 980000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-04T17:13:26.755781",
+    "recorded_at": "2026-12-05T00:03:51.288128",
     "price": 957000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-04T17:13:26.755781",
+    "recorded_at": "2026-12-05T00:03:51.288128",
     "price": 972000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-05T17:13:26.755781",
+    "recorded_at": "2026-12-06T00:03:51.288128",
     "price": 966000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-05T17:13:26.755781",
+    "recorded_at": "2026-12-06T00:03:51.288128",
     "price": 965000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-06T17:13:26.755781",
+    "recorded_at": "2026-12-07T00:03:51.288128",
     "price": 971000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-06T17:13:26.755781",
+    "recorded_at": "2026-12-07T00:03:51.288128",
     "price": 978000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-07T17:13:26.755781",
+    "recorded_at": "2026-12-08T00:03:51.288128",
     "price": 967000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-07T17:13:26.755781",
+    "recorded_at": "2026-12-08T00:03:51.288128",
     "price": 982000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-08T17:13:26.755781",
+    "recorded_at": "2026-12-09T00:03:51.288128",
     "price": 957000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-08T17:13:26.755781",
+    "recorded_at": "2026-12-09T00:03:51.288128",
     "price": 985000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-09T17:13:26.755781",
+    "recorded_at": "2026-12-10T00:03:51.288128",
     "price": 873000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-09T17:13:26.755781",
+    "recorded_at": "2026-12-10T00:03:51.288128",
     "price": 976000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-10T17:13:26.755781",
+    "recorded_at": "2026-12-11T00:03:51.288128",
     "price": 782000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-10T17:13:26.755781",
+    "recorded_at": "2026-12-11T00:03:51.288128",
     "price": 982000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-11T17:13:26.755781",
+    "recorded_at": "2026-12-12T00:03:51.288128",
     "price": 695000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-11T17:13:26.755781",
+    "recorded_at": "2026-12-12T00:03:51.288128",
     "price": 972000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-12T17:13:26.755781",
+    "recorded_at": "2026-12-13T00:03:51.288128",
     "price": 618000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-12T17:13:26.755781",
+    "recorded_at": "2026-12-13T00:03:51.288128",
     "price": 969000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-13T17:13:26.755781",
+    "recorded_at": "2026-12-14T00:03:51.288128",
     "price": 562000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-13T17:13:26.755781",
+    "recorded_at": "2026-12-14T00:03:51.288128",
     "price": 983000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-14T17:13:26.755781",
+    "recorded_at": "2026-12-15T00:03:51.288128",
     "price": 507000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-14T17:13:26.755781",
+    "recorded_at": "2026-12-15T00:03:51.288128",
     "price": 987000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-15T17:13:26.755781",
+    "recorded_at": "2026-12-16T00:03:51.288128",
     "price": 461000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-15T17:13:26.755781",
+    "recorded_at": "2026-12-16T00:03:51.288128",
     "price": 989000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-16T17:13:26.755781",
+    "recorded_at": "2026-12-17T00:03:51.288128",
     "price": 417000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-16T17:13:26.755781",
+    "recorded_at": "2026-12-17T00:03:51.288128",
     "price": 994000.0,
     "store_id": 2,
     "store_name": "رفاه",
@@ -843,434 +843,434 @@
   ],
   "2": [
    {
-    "recorded_at": "2026-11-16T17:13:26.755781",
+    "recorded_at": "2026-11-17T00:03:51.288128",
     "price": 1077000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-16T17:13:26.755781",
+    "recorded_at": "2026-11-17T00:03:51.288128",
     "price": 1100000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-17T17:13:26.755781",
+    "recorded_at": "2026-11-18T00:03:51.288128",
     "price": 1069000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-17T17:13:26.755781",
+    "recorded_at": "2026-11-18T00:03:51.288128",
     "price": 1116000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-18T17:13:26.755781",
+    "recorded_at": "2026-11-19T00:03:51.288128",
     "price": 1054000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-18T17:13:26.755781",
+    "recorded_at": "2026-11-19T00:03:51.288128",
     "price": 1128000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-19T17:13:26.755781",
+    "recorded_at": "2026-11-20T00:03:51.288128",
     "price": 1048000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-19T17:13:26.755781",
+    "recorded_at": "2026-11-20T00:03:51.288128",
     "price": 1111000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-20T17:13:26.755781",
+    "recorded_at": "2026-11-21T00:03:51.288128",
     "price": 1041000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-20T17:13:26.755781",
+    "recorded_at": "2026-11-21T00:03:51.288128",
     "price": 1119000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-21T17:13:26.755781",
+    "recorded_at": "2026-11-22T00:03:51.288128",
     "price": 1032000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-21T17:13:26.755781",
+    "recorded_at": "2026-11-22T00:03:51.288128",
     "price": 1125000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-22T17:13:26.755781",
+    "recorded_at": "2026-11-23T00:03:51.288128",
     "price": 1045000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-22T17:13:26.755781",
+    "recorded_at": "2026-11-23T00:03:51.288128",
     "price": 1126000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-23T17:13:26.755781",
+    "recorded_at": "2026-11-24T00:03:51.288128",
     "price": 1057000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-23T17:13:26.755781",
+    "recorded_at": "2026-11-24T00:03:51.288128",
     "price": 1118000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-24T17:13:26.755781",
+    "recorded_at": "2026-11-25T00:03:51.288128",
     "price": 1051000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-24T17:13:26.755781",
+    "recorded_at": "2026-11-25T00:03:51.288128",
     "price": 1123000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-25T17:13:26.755781",
+    "recorded_at": "2026-11-26T00:03:51.288128",
     "price": 1056000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-25T17:13:26.755781",
+    "recorded_at": "2026-11-26T00:03:51.288128",
     "price": 1110000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-26T17:13:26.755781",
+    "recorded_at": "2026-11-27T00:03:51.288128",
     "price": 1053000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-26T17:13:26.755781",
+    "recorded_at": "2026-11-27T00:03:51.288128",
     "price": 1108000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-27T17:13:26.755781",
+    "recorded_at": "2026-11-28T00:03:51.288128",
     "price": 1066000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-27T17:13:26.755781",
+    "recorded_at": "2026-11-28T00:03:51.288128",
     "price": 1106000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-28T17:13:26.755781",
+    "recorded_at": "2026-11-29T00:03:51.288128",
     "price": 1065000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-28T17:13:26.755781",
+    "recorded_at": "2026-11-29T00:03:51.288128",
     "price": 1121000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-29T17:13:26.755781",
+    "recorded_at": "2026-11-30T00:03:51.288128",
     "price": 1057000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-29T17:13:26.755781",
+    "recorded_at": "2026-11-30T00:03:51.288128",
     "price": 1134000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-30T17:13:26.755781",
+    "recorded_at": "2026-12-01T00:03:51.288128",
     "price": 1049000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-30T17:13:26.755781",
+    "recorded_at": "2026-12-01T00:03:51.288128",
     "price": 1126000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-01T17:13:26.755781",
+    "recorded_at": "2026-12-02T00:03:51.288128",
     "price": 1051000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-01T17:13:26.755781",
+    "recorded_at": "2026-12-02T00:03:51.288128",
     "price": 1126000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-02T17:13:26.755781",
+    "recorded_at": "2026-12-03T00:03:51.288128",
     "price": 1043000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-02T17:13:26.755781",
+    "recorded_at": "2026-12-03T00:03:51.288128",
     "price": 1115000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-03T17:13:26.755781",
+    "recorded_at": "2026-12-04T00:03:51.288128",
     "price": 1046000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-03T17:13:26.755781",
+    "recorded_at": "2026-12-04T00:03:51.288128",
     "price": 1129000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-04T17:13:26.755781",
+    "recorded_at": "2026-12-05T00:03:51.288128",
     "price": 1059000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-04T17:13:26.755781",
+    "recorded_at": "2026-12-05T00:03:51.288128",
     "price": 1141000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-05T17:13:26.755781",
+    "recorded_at": "2026-12-06T00:03:51.288128",
     "price": 1055000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-05T17:13:26.755781",
+    "recorded_at": "2026-12-06T00:03:51.288128",
     "price": 1134000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-06T17:13:26.755781",
+    "recorded_at": "2026-12-07T00:03:51.288128",
     "price": 1046000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-06T17:13:26.755781",
+    "recorded_at": "2026-12-07T00:03:51.288128",
     "price": 1139000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-07T17:13:26.755781",
+    "recorded_at": "2026-12-08T00:03:51.288128",
     "price": 1062000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-07T17:13:26.755781",
+    "recorded_at": "2026-12-08T00:03:51.288128",
     "price": 1143000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-08T17:13:26.755781",
+    "recorded_at": "2026-12-09T00:03:51.288128",
     "price": 1062000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-08T17:13:26.755781",
+    "recorded_at": "2026-12-09T00:03:51.288128",
     "price": 1131000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-09T17:13:26.755781",
+    "recorded_at": "2026-12-10T00:03:51.288128",
     "price": 1049000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-09T17:13:26.755781",
+    "recorded_at": "2026-12-10T00:03:51.288128",
     "price": 1026000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-10T17:13:26.755781",
+    "recorded_at": "2026-12-11T00:03:51.288128",
     "price": 1035000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-10T17:13:26.755781",
+    "recorded_at": "2026-12-11T00:03:51.288128",
     "price": 924000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-11T17:13:26.755781",
+    "recorded_at": "2026-12-12T00:03:51.288128",
     "price": 1023000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-11T17:13:26.755781",
+    "recorded_at": "2026-12-12T00:03:51.288128",
     "price": 839000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-12T17:13:26.755781",
+    "recorded_at": "2026-12-13T00:03:51.288128",
     "price": 1027000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-12T17:13:26.755781",
+    "recorded_at": "2026-12-13T00:03:51.288128",
     "price": 756000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-13T17:13:26.755781",
+    "recorded_at": "2026-12-14T00:03:51.288128",
     "price": 1036000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-13T17:13:26.755781",
+    "recorded_at": "2026-12-14T00:03:51.288128",
     "price": 670000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-14T17:13:26.755781",
+    "recorded_at": "2026-12-15T00:03:51.288128",
     "price": 1033000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-14T17:13:26.755781",
+    "recorded_at": "2026-12-15T00:03:51.288128",
     "price": 600000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-15T17:13:26.755781",
+    "recorded_at": "2026-12-16T00:03:51.288128",
     "price": 1020000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-15T17:13:26.755781",
+    "recorded_at": "2026-12-16T00:03:51.288128",
     "price": 532000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-16T17:13:26.755781",
+    "recorded_at": "2026-12-17T00:03:51.288128",
     "price": 1016000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-16T17:13:26.755781",
+    "recorded_at": "2026-12-17T00:03:51.288128",
     "price": 485000.0,
     "store_id": 2,
     "store_name": "رفاه",
@@ -1279,434 +1279,434 @@
   ],
   "3": [
    {
-    "recorded_at": "2026-11-16T17:13:26.755781",
+    "recorded_at": "2026-11-17T00:03:51.288128",
     "price": 1086000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-16T17:13:26.755781",
+    "recorded_at": "2026-11-17T00:03:51.288128",
     "price": 918000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-17T17:13:26.755781",
+    "recorded_at": "2026-11-18T00:03:51.288128",
     "price": 1080000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-17T17:13:26.755781",
+    "recorded_at": "2026-11-18T00:03:51.288128",
     "price": 910000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-18T17:13:26.755781",
+    "recorded_at": "2026-11-19T00:03:51.288128",
     "price": 1066000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-18T17:13:26.755781",
+    "recorded_at": "2026-11-19T00:03:51.288128",
     "price": 921000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-19T17:13:26.755781",
+    "recorded_at": "2026-11-20T00:03:51.288128",
     "price": 1078000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-19T17:13:26.755781",
+    "recorded_at": "2026-11-20T00:03:51.288128",
     "price": 931000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-20T17:13:26.755781",
+    "recorded_at": "2026-11-21T00:03:51.288128",
     "price": 1092000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-20T17:13:26.755781",
+    "recorded_at": "2026-11-21T00:03:51.288128",
     "price": 919000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-21T17:13:26.755781",
+    "recorded_at": "2026-11-22T00:03:51.288128",
     "price": 1079000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-21T17:13:26.755781",
+    "recorded_at": "2026-11-22T00:03:51.288128",
     "price": 912000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-22T17:13:26.755781",
+    "recorded_at": "2026-11-23T00:03:51.288128",
     "price": 1078000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-22T17:13:26.755781",
+    "recorded_at": "2026-11-23T00:03:51.288128",
     "price": 917000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-23T17:13:26.755781",
+    "recorded_at": "2026-11-24T00:03:51.288128",
     "price": 1064000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-23T17:13:26.755781",
+    "recorded_at": "2026-11-24T00:03:51.288128",
     "price": 909000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-24T17:13:26.755781",
+    "recorded_at": "2026-11-25T00:03:51.288128",
     "price": 1073000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-24T17:13:26.755781",
+    "recorded_at": "2026-11-25T00:03:51.288128",
     "price": 899000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-25T17:13:26.755781",
+    "recorded_at": "2026-11-26T00:03:51.288128",
     "price": 1081000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-25T17:13:26.755781",
+    "recorded_at": "2026-11-26T00:03:51.288128",
     "price": 911000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-26T17:13:26.755781",
+    "recorded_at": "2026-11-27T00:03:51.288128",
     "price": 1069000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-26T17:13:26.755781",
+    "recorded_at": "2026-11-27T00:03:51.288128",
     "price": 913000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-27T17:13:26.755781",
+    "recorded_at": "2026-11-28T00:03:51.288128",
     "price": 1068000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-27T17:13:26.755781",
+    "recorded_at": "2026-11-28T00:03:51.288128",
     "price": 912000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-28T17:13:26.755781",
+    "recorded_at": "2026-11-29T00:03:51.288128",
     "price": 1070000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-28T17:13:26.755781",
+    "recorded_at": "2026-11-29T00:03:51.288128",
     "price": 920000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-29T17:13:26.755781",
+    "recorded_at": "2026-11-30T00:03:51.288128",
     "price": 1063000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-29T17:13:26.755781",
+    "recorded_at": "2026-11-30T00:03:51.288128",
     "price": 928000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-30T17:13:26.755781",
+    "recorded_at": "2026-12-01T00:03:51.288128",
     "price": 1074000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-11-30T17:13:26.755781",
+    "recorded_at": "2026-12-01T00:03:51.288128",
     "price": 919000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-01T17:13:26.755781",
+    "recorded_at": "2026-12-02T00:03:51.288128",
     "price": 1072000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-01T17:13:26.755781",
+    "recorded_at": "2026-12-02T00:03:51.288128",
     "price": 908000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-02T17:13:26.755781",
+    "recorded_at": "2026-12-03T00:03:51.288128",
     "price": 1063000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-02T17:13:26.755781",
+    "recorded_at": "2026-12-03T00:03:51.288128",
     "price": 906000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-03T17:13:26.755781",
+    "recorded_at": "2026-12-04T00:03:51.288128",
     "price": 1064000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-03T17:13:26.755781",
+    "recorded_at": "2026-12-04T00:03:51.288128",
     "price": 904000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-04T17:13:26.755781",
+    "recorded_at": "2026-12-05T00:03:51.288128",
     "price": 1071000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-04T17:13:26.755781",
+    "recorded_at": "2026-12-05T00:03:51.288128",
     "price": 903000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-05T17:13:26.755781",
+    "recorded_at": "2026-12-06T00:03:51.288128",
     "price": 1062000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-05T17:13:26.755781",
+    "recorded_at": "2026-12-06T00:03:51.288128",
     "price": 910000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-06T17:13:26.755781",
+    "recorded_at": "2026-12-07T00:03:51.288128",
     "price": 1056000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-06T17:13:26.755781",
+    "recorded_at": "2026-12-07T00:03:51.288128",
     "price": 914000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-07T17:13:26.755781",
+    "recorded_at": "2026-12-08T00:03:51.288128",
     "price": 1071000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-07T17:13:26.755781",
+    "recorded_at": "2026-12-08T00:03:51.288128",
     "price": 928000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-08T17:13:26.755781",
+    "recorded_at": "2026-12-09T00:03:51.288128",
     "price": 1076000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-08T17:13:26.755781",
+    "recorded_at": "2026-12-09T00:03:51.288128",
     "price": 917000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-09T17:13:26.755781",
+    "recorded_at": "2026-12-10T00:03:51.288128",
     "price": 967000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-09T17:13:26.755781",
+    "recorded_at": "2026-12-10T00:03:51.288128",
     "price": 914000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-10T17:13:26.755781",
+    "recorded_at": "2026-12-11T00:03:51.288128",
     "price": 870000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-10T17:13:26.755781",
+    "recorded_at": "2026-12-11T00:03:51.288128",
     "price": 909000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-11T17:13:26.755781",
+    "recorded_at": "2026-12-12T00:03:51.288128",
     "price": 775000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-11T17:13:26.755781",
+    "recorded_at": "2026-12-12T00:03:51.288128",
     "price": 919000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-12T17:13:26.755781",
+    "recorded_at": "2026-12-13T00:03:51.288128",
     "price": 691000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-12T17:13:26.755781",
+    "recorded_at": "2026-12-13T00:03:51.288128",
     "price": 912000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-13T17:13:26.755781",
+    "recorded_at": "2026-12-14T00:03:51.288128",
     "price": 619000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-13T17:13:26.755781",
+    "recorded_at": "2026-12-14T00:03:51.288128",
     "price": 904000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-14T17:13:26.755781",
+    "recorded_at": "2026-12-15T00:03:51.288128",
     "price": 559000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-14T17:13:26.755781",
+    "recorded_at": "2026-12-15T00:03:51.288128",
     "price": 903000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-15T17:13:26.755781",
+    "recorded_at": "2026-12-16T00:03:51.288128",
     "price": 499000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-15T17:13:26.755781",
+    "recorded_at": "2026-12-16T00:03:51.288128",
     "price": 900000.0,
     "store_id": 2,
     "store_name": "رفاه",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-16T17:13:26.755781",
+    "recorded_at": "2026-12-17T00:03:51.288128",
     "price": 445000.0,
     "store_id": 1,
     "store_name": "فروشگاه آزمایشی دمو",
     "verification": "verified"
    },
    {
-    "recorded_at": "2026-12-16T17:13:26.755781",
+    "recorded_at": "2026-12-17T00:03:51.288128",
     "price": 894000.0,
     "store_id": 2,
     "store_name": "رفاه",
@@ -1735,7 +1735,7 @@
      "branch_id": null,
      "price": 417000.0,
      "previous_price": null,
-     "recorded_at": "2026-12-16T17:13:26.755781",
+     "recorded_at": "2026-12-17T00:03:51.288128",
      "verification": "verified",
      "is_cheapest": true,
      "diff_from_cheapest_percent": 0.0
@@ -1746,7 +1746,7 @@
      "branch_id": null,
      "price": 994000.0,
      "previous_price": null,
-     "recorded_at": "2026-12-16T17:13:26.755781",
+     "recorded_at": "2026-12-17T00:03:51.288128",
      "verification": "verified",
      "is_cheapest": false,
      "diff_from_cheapest_percent": 138.37
@@ -1796,7 +1796,7 @@
      "branch_id": null,
      "price": 485000.0,
      "previous_price": null,
-     "recorded_at": "2026-12-16T17:13:26.755781",
+     "recorded_at": "2026-12-17T00:03:51.288128",
      "verification": "verified",
      "is_cheapest": true,
      "diff_from_cheapest_percent": 0.0
@@ -1807,7 +1807,7 @@
      "branch_id": null,
      "price": 1016000.0,
      "previous_price": null,
-     "recorded_at": "2026-12-16T17:13:26.755781",
+     "recorded_at": "2026-12-17T00:03:51.288128",
      "verification": "verified",
      "is_cheapest": false,
      "diff_from_cheapest_percent": 109.48
@@ -1841,7 +1841,7 @@
      "branch_id": null,
      "price": 445000.0,
      "previous_price": null,
-     "recorded_at": "2026-12-16T17:13:26.755781",
+     "recorded_at": "2026-12-17T00:03:51.288128",
      "verification": "verified",
      "is_cheapest": true,
      "diff_from_cheapest_percent": 0.0
@@ -1852,7 +1852,7 @@
      "branch_id": null,
      "price": 894000.0,
      "previous_price": null,
-     "recorded_at": "2026-12-16T17:13:26.755781",
+     "recorded_at": "2026-12-17T00:03:51.288128",
      "verification": "verified",
      "is_cheapest": false,
      "diff_from_cheapest_percent": 100.9
@@ -1867,7 +1867,7 @@
    "note": "داوری بر اساس تاریخچه قیمت همین محصول محاسبه می‌شود"
   }
  },
- "_auto_updated_at": "2026-12-16T17:13:26.036593+00:00",
+ "_auto_updated_at": "2026-12-17T00:03:50.166759+00:00",
  "_collection": {
   "reachable_sites": 1,
   "sites_with_price_content": 0,
