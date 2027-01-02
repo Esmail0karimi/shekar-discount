@@ -1,14 +1,14 @@
 # گزارش جمع‌آوری خودکار (GitHub Actions)
 
-- زمان اجرا (UTC): `2027-01-01T19:51:13.556619+00:00`
-- دامنه‌های در دسترس از سرور CI: **1 از 18**
+- زمان اجرا (UTC): `2027-01-02T06:09:30.205318+00:00`
+- دامنه‌های در دسترس از سرور CI: **0 از 18**
 - اجرای Collector: 0 · تخفیف‌های غیرآزمایشی ثبت‌شده: 0
 - منابع پیکربندی‌شده در این اجرا: 0
 
 | فروشگاه | دامنه | وضعیت | جزئیات | محتوای قیمت |
 |---|---|---|---|---|
 | رفاه | https://www.refah-chain.ir/ | unreachable | ConnectError | — |
-| افق کوروش | https://okala.ir/ | reachable | HTTP 200 | — |
+| افق کوروش | https://okala.ir/ | unreachable | ConnectError | — |
 | جانبو | https://canbo.ir/ | unreachable | ConnectError | — |
 | هایپراستار | https://hyperstar.ir/ | unreachable | ConnectError | — |
 | هایپر قدمت | — | no-website | دامنه‌ای ثبت نشده | — |
